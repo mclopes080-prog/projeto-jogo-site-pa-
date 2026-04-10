@@ -3,18 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O Humano - Jogo Construct 3</title>
+    <title>MAELSTRON: O ÚLTIMO HUMANO</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="particles-small"></div>
-    <div id="particles-medium"></div>
-
     <header>
-        <div class="header-content">
-            <img src="logo do jogo.png" alt="Logo" id="project-logo">
-            <nav id="nav-links">
-                <a href="#inicio" class="active">Início</a>
+        <div class="conteudo-cabecalho">
+            <img src="Logo do jogo Maelstron.png" alt="Logo" id="logo-projeto">
+            <nav id="links-navegacao">
+                <a href="#inicio" class="ativo">Início</a>
                 <a href="#jogo" class="nav-jogo">Jogo</a>
                 <a href="#sobre-mim">Sobre Mim</a>
                 <a href="#contato">Contato</a>
@@ -22,81 +19,102 @@
         </div>
     </header>
 
-    <main id="game-container">
+    <main id="container-jogo">
+        <!-- Requisito 5: Saudação Personalizada -->
+        <div id="container-saudacao" class="saudacao-box">
+            <h3>BEM-VINDO AO JOGO!</h3>
+            <input type="text" id="input-nome" placeholder="Digite seu nome..." class="input-estilizado">
+            <button id="btn-saudacao" class="btn-jogar btn-saudacao-ajuste">ENVIAR</button>
+            <p id="msg-saudacao" class="msg-saudacao-estilo"></p>
+        </div>
+
         <!-- Seção Início -->
         <section id="inicio">
-            <div class="game-intro">
-                <div class="main-image-container">
-                    <img src="https://placehold.jp/24/333333/ffffff/600x350.png?text=SCREENSHOT+DO+JOGO" alt="Screenshot do Jogo" class="main-game-img">
+            <div class="introducao-jogo">
+                <div class="container-imagem-principal">
+                    <img src="Captura de tela 2026-04-10 144604.png" alt="Screenshot do Jogo" class="img-jogo-principal">
                 </div>
-                <div class="game-description">
-                    <h2 class="section-title" style="font-size: 2.2rem;">HISTÓRIA</h2>
+                <div class="descricao-jogo">
+                    <h2 class="titulo-secao">HISTÓRIA</h2>
                     <p>
-                        Em um mundo distante, cerca de 100 anos no futuro, o nosso planeta já havia se rendido as maquinas, já não existia mais coisas orgânicas, apenas seres sintéticos, maquinas e robôs. O nosso protagonista O Humano viveu escondido sua vida inteira pelo fato de não querer virar mais um ciborgue, e por isso ele era visto como uma anomalia, então ele decide fugir daquela cidade para viver em um lugar onde as maquinas não chegariam ate ele.
+                        Em um tempo distante, cerca de 100 anos no futuro, o nosso planeta já havia se rendido as maquinas, já não existia mais coisas orgânicas, apenas seres sintéticos, maquinas e robôs sem empatia. O nosso protagonista O Humano viveu escondido sua vida inteira pelo fato de não querer virar mais um ciborgue, e por isso ele era visto como uma anomalia, então ele precisa fugir daquela cidade para viver em um lugar onde as maquinas não chegariam ate ele.
                     </p>
-                    <a href="#jogo" class="btn-play">JOGAR AGORA</a>
+                    <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar btn-grande">JOGAR AGORA</a>
                 </div>
             </div>
 
-            <div class="characters-section">
-                <h2 class="section-title">SOBRE O JOGO</h2>
-                <div class="characters-grid">
-                    <div class="character-card">
-                        <img src="img/1.png" alt="Jogador">
+            <div class="secao-personagens">
+                <h2 class="titulo-secao">SOBRE O JOGO</h2>
+                <div class="grade-personagens">
+                    <div class="card-personagem">
+                        <img src="o humano.png" alt="Jogador">
                         <h4>O HUMANO</h4>
-                        <p>Você é o último humano da Terra. FUJA DELES!</p>
+                        <p>Você é o último humano da Terra, considerado uma anomalia para as maquinas por ser de carne e osso, FUJA DELAS!</p>
                     </div>
-                    <div class="character-card">
-                        <img src="img/2.png" alt="Moeda">
+                    <div class="card-personagem">
+                        <img src="checkpoint.png" alt="Checkpoint">
                         <h4>OBJETIVO</h4>
-                        <p>Recupere os pontos perdidos dos robôs.</p>
+                        <p>Este é o checkpoint que você precisa alcançar para vencer no jogo e fujir das maquinas.</p>
                     </div>
-                    <div class="character-card">
-                        <img src="img/3.png" alt="Inimigo">
-                        <h4>INIMIGOS</h4>
-                        <p>Robôs sem empatia que querem te capturar.</p>
+                    <div class="card-personagem">
+                        <img src="ciborgue.png" alt="Inimigo">
+                        <h4>CIBORGUE</h4>
+                        <p>Um semi-humano que se modificou para se tornar mais forte, mas que perdeu sua humanidade.</p>
+                    </div>
+                    <div class="card-personagem">
+                        <img src="pontos.png" alt="Pontos">
+                        <h4>PONTOS</h4>
+                        <p>Sao os pontos que voce vai encontrar pelo caminho, tente coletar todos eles.</p>
+                    </div>
+                    <div class="card-personagem">
+                        <img src="robotdog.png" alt="Robotdog">
+                        <h4>ROBOTDOG</h4>
+                        <p>Um cachorro completamente robótico, ágil e perigoso.</p>
+                    </div>
+                    <div class="card-personagem">
+                        <img src="drone.png" alt="Drone">
+                        <h4>DRONE</h4>
+                        <p>Um pequeno drone que esta sempre vigiando a area, mas evite ser detectado.</p>
                     </div>
                 </div>
                 <div style="text-align: center; padding-top: 2rem;">
-                    <a href="#jogo" class="btn-play">JOGAR AGORA</a>
+                    <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar btn-grande">JOGAR AGORA</a>
                 </div>
             </div>
         </section>
 
         <!-- Seção do Jogo -->
-        <section id="jogo" class="section-common">
-            <h2 class="section-title">JOGAR AGORA</h2>
-            <div id="game-canvas-container">
-                <p>O seu jogo do Construct 3 será carregado aqui.</p>
+        <section id="jogo" class="secao-comum">
+            <h2 class="titulo-secao">JOGAR AGORA</h2>
+            <div id="container-canvas-jogo">
+                <iframe src="MAELSTRON/index.html" class="iframe-jogo" allowfullscreen></iframe>
+            </div>
+            <div style="margin-top: 2rem;">
+                <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar">ABRIR EM NOVA ABA</a>
             </div>
         </section>
 
         <!-- Seção Sobre Mim -->
-        <section id="sobre-mim" class="section-common">
-            <h2 class="section-title">SOBRE MIM</h2>
-            <p style="max-width: 800px; margin: 0 auto; line-height: 1.8; color: #ccc;">
-                Olá! Eu sou o Matheus Lopes, desenvolvedor apaixonado por criar experiências digitais imersivas e jogos envolventes. Este projeto une estética neon vibrante com mecânicas de jogo fluidas.
+        <section id="sobre-mim" class="secao-comum">
+            <h2 class="titulo-secao">SOBRE MIM</h2>
+            <p class="texto-sobre-mim">
+                Me chamo Matheus Cabreira Lopes, tenho 18 anos, e estou cursando a faculdade de Inteligência Artificial no Integrado. Não sou muito experiente com computadores, mas tenho um grande interesse em aprender sobre códigos e linguagens de programação. Este é o meu primeiro contato com códigos e o Construct 3, e espero que você goste do meu projeto!
             </p>
-            <div style="margin-top: 2rem;">
-                <a href="#jogo" class="btn-play">JOGAR AGORA</a>
-            </div>
         </section>
 
         <!-- Seção Contato -->
-        <section id="contato" class="section-common">
-            <h2 class="section-title">CONTATO</h2>
-            <div class="contact-links">
-                <a href="#" class="btn-play" style="background: #333;">EMAIL</a>
-                <a href="#" class="btn-play" style="background: #171515;">GITHUB</a>
-            </div>
-            <div style="margin-top: 2rem;">
-                <a href="#jogo" class="btn-play">JOGAR AGORA</a>
+        <section id="contato" class="secao-comum">
+            <h2 class="titulo-secao">CONTATO</h2>
+            <div class="links-contato">
+                <a href="mailto:mclopes080@gmail.com" class="btn-jogar btn-email">EMAIL</a>
+                <a href="https://github.com/mclopes080-prog" target="_blank" class="btn-jogar btn-github">GITHUB</a>
+                <a href="https://www.instagram.com/mmtheuss.z_" target="_blank" class="btn-jogar btn-instagram">INSTAGRAM</a>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>Desenvolvido por Matheus Lopes</p>
+        <p>Desenvolvido por Matheus C. Lopes</p>
     </footer>
 
     <script src="script.js"></script>

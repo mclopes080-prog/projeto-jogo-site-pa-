@@ -1,20 +1,58 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const navLinks = document.querySelectorAll('#nav-links a');
+    // --- REQUISITO 1: Manipulação de Dados Estáticos (5 variáveis/constantes) ---
+    const NOME_JOGO = "O HUMANO";
+    const DESENVOLVEDOR = "Matheus C. Lopes";
+    const CATEGORIA = "Aventura / Plataforma";
+    const VERSAO_BETA = "v1.0.4";
+    const IDADE_MINIMA = 11;
 
-    // Scroll suave e troca da classe active (marcação do usuário)
-    navLinks.forEach(link => {
+    // Alerta de boas-vindas simples
+    alert("Bem vindo ao meu site");
+
+    // --- REQUISITOS 2, 3 e 4: Prompt, Lógica de Idade e Blur via DOM ---
+    const idadeUsuario = prompt("Qual a sua idade?");
+    const secaoContato = document.getElementById('contato');
+
+    if (secaoContato) {
+        if (idadeUsuario >= IDADE_MINIMA) {
+            alert("Acesso Liberado");
+            secaoContato.style.filter = "none"; 
+        } else {
+            alert("Acesso Negado");
+            secaoContato.style.filter = "blur(15px)";
+            secaoContato.style.pointerEvents = "none";
+        }
+    }
+
+    // --- REQUISITO 5: Interatividade com Input de Texto (Saudação) ---
+    const btnSaudacao = document.getElementById('btn-saudacao');
+    const inputNome = document.getElementById('input-nome');
+    const msgSaudacao = document.getElementById('msg-saudacao');
+
+    if (btnSaudacao && inputNome && msgSaudacao) {
+        btnSaudacao.addEventListener('click', () => {
+            const nome = inputNome.value;
+            if (nome.trim() !== "") {
+                msgSaudacao.innerText = `Olá, ${nome}! Bem vindo ao mundo de MAELSTRON: O ÚLTIMO HUMANO`;
+                msgSaudacao.style.color = "var(--cor-primaria)";
+            } else {
+                msgSaudacao.innerText = "Por favor, digite seu nome.";
+            }
+        });
+    }
+
+    // --- Scroll suave e troca da classe ativo ---
+    const linksNavegacao = document.querySelectorAll('#links-navegacao a');
+    linksNavegacao.forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
-            const targetId = this.getAttribute('href');
-            const targetSection = document.querySelector(targetId);
+            const idAlvo = this.getAttribute('href');
+            const secaoAlvo = document.querySelector(idAlvo);
 
-            if (targetSection) {
-                // Rola suavemente até a seção
-                targetSection.scrollIntoView({ behavior: 'smooth' });
-
-                // Remove active de todos e adiciona no clicado
-                navLinks.forEach(l => l.classList.remove('active'));
-                this.classList.add('active');
+            if (secaoAlvo) {
+                secaoAlvo.scrollIntoView({ behavior: 'smooth' });
+                linksNavegacao.forEach(l => l.classList.remove('ativo'));
+                this.classList.add('ativo');
             }
         });
     });
