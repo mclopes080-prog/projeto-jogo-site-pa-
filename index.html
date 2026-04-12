@@ -8,107 +8,107 @@
 </head>
 <body>
     <header>
-        <div class="conteudo-cabecalho">
-            <img src="Logo do jogo Maelstron.png" alt="Logo" id="logo-projeto">
-            <nav id="links-navegacao">
+        <div class="conteudodoheader">
+            <img src="Logo do jogo Maelstron.png" alt="Logo" id="logoprojeto">
+            <nav id="linksnavegacao">
                 <a href="#inicio" class="ativo">Início</a>
-                <a href="#jogo" class="nav-jogo">Jogo</a>
-                <a href="#sobre-mim">Sobre Mim</a>
+                <a href="#jogo" class="navjogo">Jogo</a>
+                <a href="#sobremim">Sobre Mim</a>
                 <a href="#contato">Contato</a>
             </nav>
         </div>
     </header>
 
-    <main id="container-jogo">
-        <!-- Requisito 5: Saudação Personalizada -->
-        <div id="container-saudacao" class="saudacao-box">
+    <main id="quadrojogo">
+        <!-- Requisito 5: Bem Vindo Personalizado -->
+        <div id="quadrobemvindo" class="bemvindobox">
             <h3>BEM-VINDO AO JOGO!</h3>
-            <input type="text" id="input-nome" placeholder="Digite seu nome..." class="input-estilizado">
-            <button id="btn-saudacao" class="btn-jogar btn-saudacao-ajuste">ENVIAR</button>
-            <p id="msg-saudacao" class="msg-saudacao-estilo"></p>
+            <input type="text" id="inputnome" placeholder="Digite seu nome..." class="inputestilizado">
+            <button id="btnbemvindo" class="btnjogar btnbemvindoajuste">ENVIAR</button>
+            <p id="msgbemvindo" class="msgbemvindoestilo"></p>
         </div>
 
-        <!-- Seção Início -->
+        <!-- Pagina Início -->
         <section id="inicio">
-            <div class="introducao-jogo">
-                <div class="container-imagem-principal">
-                    <img src="Captura de tela 2026-04-10 144604.png" alt="Screenshot do Jogo" class="img-jogo-principal">
+            <div class="introducaojogo">
+                <div class="quadroimagemprincipal">
+                    <img src="Captura de tela 2026-04-10 144604.png" alt="Screenshot do Jogo" class="imgjogoprincipal">
                 </div>
-                <div class="descricao-jogo">
-                    <h2 class="titulo-secao">HISTÓRIA</h2>
+                <div class="descricaojogo">
+                    <h2 class="titulopagina">HISTÓRIA</h2>
                     <p>
                         Em um tempo distante, cerca de 100 anos no futuro, o nosso planeta já havia se rendido as maquinas, já não existia mais coisas orgânicas, apenas seres sintéticos, maquinas e robôs sem empatia. O nosso protagonista O Humano viveu escondido sua vida inteira pelo fato de não querer virar mais um ciborgue, e por isso ele era visto como uma anomalia, então ele precisa fugir daquela cidade para viver em um lugar onde as maquinas não chegariam ate ele.
                     </p>
-                    <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar btn-grande">JOGAR AGORA</a>
+                    <a href="MAELSTRON/index.html" target="_blank" class="btnjogar btngrande">JOGAR AGORA</a>
                 </div>
             </div>
 
-            <div class="secao-personagens">
-                <h2 class="titulo-secao">SOBRE O JOGO</h2>
-                <div class="grade-personagens">
-                    <div class="card-personagem">
+            <div class="paginapersonagens">
+                <h2 class="titulopagina">SOBRE O JOGO</h2>
+                <div class="gradepersonagens">
+                    <div class="card sobreohumano">
                         <img src="o humano.png" alt="Jogador">
                         <h4>O HUMANO</h4>
                         <p>Você é o último humano da Terra, considerado uma anomalia para as maquinas por ser de carne e osso, FUJA DELAS!</p>
                     </div>
-                    <div class="card-personagem">
+                    <div class="card sobreoobjetivo">
                         <img src="checkpoint.png" alt="Checkpoint">
                         <h4>OBJETIVO</h4>
                         <p>Este é o checkpoint que você precisa alcançar para vencer no jogo e fujir das maquinas.</p>
                     </div>
-                    <div class="card-personagem">
+                    <div class="card sobreociborgue">
                         <img src="ciborgue.png" alt="Inimigo">
                         <h4>CIBORGUE</h4>
                         <p>Um semi-humano que se modificou para se tornar mais forte, mas que perdeu sua humanidade.</p>
                     </div>
-                    <div class="card-personagem">
+                    <div class="card sobreospontos">
                         <img src="pontos.png" alt="Pontos">
                         <h4>PONTOS</h4>
                         <p>Sao os pontos que voce vai encontrar pelo caminho, tente coletar todos eles.</p>
                     </div>
-                    <div class="card-personagem">
+                    <div class="card sobreorobotdog">
                         <img src="robotdog.png" alt="Robotdog">
                         <h4>ROBOTDOG</h4>
                         <p>Um cachorro completamente robótico, ágil e perigoso.</p>
                     </div>
-                    <div class="card-personagem">
+                    <div class="card sobreodrone">
                         <img src="drone.png" alt="Drone">
                         <h4>DRONE</h4>
                         <p>Um pequeno drone que esta sempre vigiando a area, mas evite ser detectado.</p>
                     </div>
                 </div>
-                <div style="text-align: center; padding-top: 2rem;">
-                    <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar btn-grande">JOGAR AGORA</a>
+                <div class="alinharcentrotopo">
+                    <a href="MAELSTRON/index.html" target="_blank" class="btnjogar btngrande">JOGAR AGORA</a>
                 </div>
             </div>
         </section>
 
-        <!-- Seção do Jogo -->
-        <section id="jogo" class="secao-comum">
-            <h2 class="titulo-secao">JOGAR AGORA</h2>
-            <div id="container-canvas-jogo">
-                <iframe src="MAELSTRON/index.html" class="iframe-jogo" allowfullscreen></iframe>
+        <!-- Pagina do Jogo -->
+        <section id="jogo" class="espacodapagina">
+            <h2 class="titulopagina">JOGAR AGORA</h2>
+            <div id="quadrodejogo">
+                <iframe src="MAELSTRON/index.html" class="iframejogo" allowfullscreen></iframe>
             </div>
-            <div style="margin-top: 2rem;">
-                <a href="MAELSTRON/index.html" target="_blank" class="btn-jogar">ABRIR EM NOVA ABA</a>
+            <div class="margemtopomedia">
+                <a href="MAELSTRON/index.html" target="_blank" class="btnjogar">ABRIR EM NOVA ABA</a>
             </div>
         </section>
 
-        <!-- Seção Sobre Mim -->
-        <section id="sobre-mim" class="secao-comum">
-            <h2 class="titulo-secao">SOBRE MIM</h2>
-            <p class="texto-sobre-mim">
+        <!-- Pagina Sobre Mim -->
+        <section id="sobremim" class="espacodapagina">
+            <h2 class="titulopagina">SOBRE MIM</h2>
+            <p class="textosobremim">
                 Me chamo Matheus Cabreira Lopes, tenho 18 anos, e estou cursando a faculdade de Inteligência Artificial no Integrado. Não sou muito experiente com computadores, mas tenho um grande interesse em aprender sobre códigos e linguagens de programação. Este é o meu primeiro contato com códigos e o Construct 3, e espero que você goste do meu projeto!
             </p>
         </section>
 
-        <!-- Seção Contato -->
-        <section id="contato" class="secao-comum">
-            <h2 class="titulo-secao">CONTATO</h2>
-            <div class="links-contato">
-                <a href="mailto:mclopes080@gmail.com" class="btn-jogar btn-email">EMAIL</a>
-                <a href="https://github.com/mclopes080-prog" target="_blank" class="btn-jogar btn-github">GITHUB</a>
-                <a href="https://www.instagram.com/mmtheuss.z_" target="_blank" class="btn-jogar btn-instagram">INSTAGRAM</a>
+        <!-- Pagina Contato -->
+        <section id="contato" class="espacodapagina">
+            <h2 class="titulopagina">CONTATO</h2>
+            <div class="linkscontato">
+                <a href="email:mclopes080@gmail.com" class="btnjogar btnemail">EMAIL</a>
+                <a href="https://github.com/mclopes080-prog" target="_blank" class="btnjogar btngithub">GITHUB</a>
+                <a href="https://www.instagram.com/mmtheuss.z_" target="_blank" class="btnjogar btninstagram">INSTAGRAM</a>
             </div>
         </section>
     </main>

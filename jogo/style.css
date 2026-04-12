@@ -1,0 +1,11 @@
+body { 
+    background: #000; 
+    color: #9b5de5; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+    font-family: sans-serif; 
+    text-align: center; 
+}
